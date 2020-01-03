@@ -1,3 +1,5 @@
 Welcome to the dnsmonitor wiki!
 
-Read about: [alerting](Alerting).
+Read about:
+* [Alerting](Alerting).
+* [IntegrationTests](IntegrationTests)
