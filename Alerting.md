@@ -1,5 +1,3 @@
-# Alerting
-
 ## E-Mail
 
 ```
