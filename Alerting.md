@@ -20,8 +20,12 @@ DNSMONITOR_MAIL_TO	String		true
 
 ## SMS
 
+### Messagebird
+
+https://www.messagebird.com/en/
+
 ```
-$ ./bin/dnsmonitor -domain google.com --sms
+$ ./bin/dnsmonitor -domain google.com -sms -vendor messagebird
 ```
 
 Configuration:
@@ -33,4 +37,22 @@ KEY	TYPE	DEFAULT	REQUIRED	DESCRIPTION
 DNSMONITOR_MESSAGEBIRD_ACCESSKEY	String		true	
 DNSMONITOR_MESSAGEBIRD_SENDER	String		true	
 DNSMONITOR_MESSAGEBIRD_RECEIPIENTS	Comma-separated list of String		true
+```
+
+
+### SMS77
+
+https://www.sms77.io/en/
+
+```
+$ ./bin/dnsmonitor -domain google.com -sms -vendor sms77
+```
+
+
+```
+KEY	TYPE	DEFAULT	REQUIRED	DESCRIPTION
+DNSMONITOR_SMS77_APIKEY	String		true	
+DNSMONITOR_SMS77_SENDER	String		true	
+DNSMONITOR_SMS77_RECIPIENT	String		true	
+DNSMONITOR_SMS77_DEBUG	True or False	false	false	
 ```
